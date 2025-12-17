@@ -14,7 +14,7 @@
 
 <a href="#content" class="skip-link">Skip to main content</a>
 
-<!-- NAVBAR -->
+<!-- HEADER -->
 <header class="navbar navbar-expand-lg navbar-light bg-white">
   <div class="container">
     <!-- Brand -->
@@ -27,59 +27,58 @@
 
     <!-- Collapse -->
     <div class="collapse navbar-collapse" id="navbarCollapse">
-      <!-- Nav -->
-      <ul class="navbar-nav mx-auto">
-        <li class="nav-item dropdown">
-          <!-- Toggle -->
-          <a class="nav-link" href="#">Home</a>
-        </li>
-        <li class="nav-item dropdown position-static">
-          <!-- Toggle -->
-          <a class="nav-link" href="#">Catalog</a>
-        </li>
-        <li class="nav-item dropdown">
-          <!-- Toggle -->
-          <a class="nav-link" href="#">Shop</a>
-        </li>
-        <li class="nav-item dropdown">
-          <!-- Toggle -->
-          <a class="nav-link" href="#">Pages</a>
-        </li>
-        <li class="nav-item dropdown">
-          <!-- Toggle -->
-          <a class="nav-link" href="#">Blog</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Docs</a>
-        </li>
-      </ul>
-
-      <!-- Nav -->
+      <!-- СТАЛО: додано семантичний <nav> як орієнтир -->
+      <nav aria-label="Primary navigation">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" aria-label="Go to Home page">Home</a>
+          </li>
+          <li class="nav-item dropdown position-static">
+            <a class="nav-link" href="#" aria-label="Browse the catalog">Catalog</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" aria-label="Go to Shop">Shop</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" aria-label="Browse pages">Pages</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="#" aria-label="Read our blog">Blog</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" aria-label="Open documentation">Docs</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <nav aria-label="Secondary navigation">
       <ul class="navbar-nav flex-row">
         <li class="nav-item">
-          <a class="nav-link" href="#">
-            <i class="fe fe-search"></i>
+          <a class="nav-link" href="#" aria-label="Search">              
+            <i class="fe fe-search" aria-hidden="true"></i>            
+          </a>
+        </li>      
+        <li class="nav-item ml-lg-n4">   
+          <a class="nav-link" href="#" aria-label="Account">              
+            <i class="fe fe-user" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-            <i class="fe fe-user"></i>
+          <a class="nav-link" href="#" aria-label="Wishlist">
+            <i class="fe fe-heart" aria-hidden="true"></i>
           </a>
         </li>
         <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-            <i class="fe fe-heart"></i>
-          </a>
-        </li>
-        <li class="nav-item ml-lg-n4">
-          <a class="nav-link" href="#">
-								<span data-cart-items="2">
-									<i class="fe fe-shopping-cart"></i>
-								</span>
+          <!-- БУЛО: лише span data-cart-items -->
+          <!-- СТАЛО: aria-label на посиланні, щоб контекст був зрозумілий -->
+          <a class="nav-link" href="#" aria-label="Shopping cart">
+            <span data-cart-items="2">
+              <i class="fe fe-shopping-cart" aria-hidden="true"></i>
+            </span>
           </a>
         </li>
       </ul>
-    </div>
+    </nav>
   </div>
 </header>
 
