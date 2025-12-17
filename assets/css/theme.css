@@ -4416,7 +4416,7 @@ input[type=submit].btn-block {
 
 .nav-tabs .nav-item.show .nav-link,
 .nav-tabs .nav-link.active {
-	color: #ff6f61;
+	color: #B30F00;
 	background-color: transparent;
 	border-color: #bababa #bababa transparent
 }
@@ -4428,7 +4428,7 @@ input[type=submit].btn-block {
 .nav-pills .nav-link.active,
 .nav-pills .show>.nav-link {
 	color: #fff;
-	background-color: #ff6f61
+	background-color: #B30F00
 }
 
 .nav-fill .nav-item {
@@ -4828,7 +4828,7 @@ input[type=submit].btn-block {
 .navbar-light .navbar-nav .nav-link.active,
 .navbar-light .navbar-nav .nav-link.show,
 .navbar-light .navbar-nav .show>.nav-link {
-	color: #ff6f61
+	color: #B30F00
 }
 
 .navbar-light .navbar-toggler {
@@ -13114,12 +13114,12 @@ button.bg-dark:hover {
 }
 
 .text-primary {
-	color: #ff6f61!important
+	color: #AD0E00!important
 }
 
 a.text-primary:focus,
 a.text-primary:hover {
-	color: #ff2915!important
+	color: #AD0E00!important
 }
 
 .text-secondary {
@@ -13190,7 +13190,7 @@ a.text-dark:hover {
 }
 
 .text-muted {
-	color: #767676!important
+	color: black!important
 }
 
 .text-black-50 {
@@ -13835,7 +13835,7 @@ a.card-img-overlay:hover {
 	justify-content: center;
 	width: 70px;
 	height: 70px;
-	background-color: #ff6f61;
+	background-color: #AD0E00;
 	border-radius: 50%;
 	color: #fff
 }
@@ -14779,16 +14779,16 @@ a.card-img-overlay:hover {
 }
 
 .nav-link.active {
-	color: #ff6f61
+	color: #B30F00
 }
 
 .nav-link.active:focus,
 .nav-link.active:hover {
-	color: #ff6f61
+	color: #B30F00
 }
 
 .nav-link:hover {
-	color: #ff6f61
+	color: #B30F00
 }
 
 .nav-link.active {
@@ -16373,7 +16373,7 @@ ul {
 
 .text-muted[href]:focus,
 .text-muted[href]:hover {
-	color: #525252!important
+	color: black!important
 }
 
 .text-decoration-underline {

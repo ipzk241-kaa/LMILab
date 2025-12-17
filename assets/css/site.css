@@ -180,3 +180,12 @@ input:focus, select:focus
 {
 	border:2px solid red !important;
 }
+
+.skip-link 
+{ 
+	position:absolute; left:-9999px; top:auto; color: #B30F00;
+}
+.skip-link:focus 
+{ 
+	left: 1rem; top: 1rem; background:#fff; padding:.5rem 1rem; z-index:10000; 
+}
