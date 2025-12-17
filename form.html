@@ -1,25 +1,16 @@
 <!doctype html>
-<html lang="en-au">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <title>Create Account | ACME Fashion House</title>
+
   <link rel="stylesheet" href="./assets/fonts/feather/feather.css">
   <link rel="stylesheet" href="./assets/css/theme.css">
   <link rel="stylesheet" href="./assets/css/site.css">
-  <title>Create Account | ACME Fashion House</title>
 </head>
 <body>
-<div class="navbar navbar-topbar navbar-expand-xl navbar-light bg-light">
-  <div class="container">
-    <!-- Promo -->
-    <div class="mr-xl-8">
-      <div id="skiplink">
-        <a href="#content">Skip to Main Content</a>
-      </div>
-      <i class="fe fe-truck mr-2"></i> <span class="heading-xxxs">Free shipping worldwide</span>
-    </div>
-  </div>
-</div>
 
 <!-- NAVBAR -->
 <header class="navbar navbar-expand-lg navbar-light bg-white">
@@ -27,7 +18,9 @@
     <!-- Brand -->
     <h1 class="sr-hidden">ACME Fashion House</h1>
     <a class="navbar-brand" href="#">
-      <img src="./assets/img/site/logo.png" width="209" height="81">
+      <!-- БУЛО: без alt -->
+      <!-- СТАЛО: додано інформативний alt -->
+      <img src="./assets/img/site/logo.png" width="209" height="81" alt="ACME Fashion House logo">
     </a>
 
     <!-- Collapse -->
@@ -105,88 +98,161 @@
 </div>
 
 
-
-<main>
+<!-- MAIN -->
+<main id="content">
 
   <!-- CREATE ACCOUNT -->
-  <div class="pt-7">
+  <section class="pt-7">
     <div class="container">
       <div class="row pb-7 border-bottom">
         <div class="col-12 col-md-6 col-lg-8">
 
-          <h2 class="contactus" id="content">Create Account</h2>
+          <h2>Create Account</h2>
           <p class="text-gray-500">
             Become an ACME privilege member and get access to exclusive early season fashion
           </p>
 
-          <div class="border">
+          <!-- БУЛО: елементи форми без <form> -->
+          <!-- СТАЛО: всі елементи обгорнуті у <form> -->
+          <form method="post" action="#" aria-label="Create account form">
 
-            <label>Title</label>
-            <div class="form-group">
-              <select class="custom-select" id="title">
-                <option value="? string: ?"></option>
-                <option value="Mr">Mr</option>
-                <option value="Mrs">Mrs</option>
-                <option value="Miss">Miss</option>
-                <option value="Ms">Ms</option>
-                <option value="Mx">Mx</option>
-                <option value="Dr">Dr</option>
-                <option value="Lord">Lord</option>
-                <option value="Lady">Lady</option>
-                <option value="Sir">Sir</option>
-                <option value="Dame">Dame</option>
-              </select>
-            </div>
+            <div class="border p-4">
 
-            <label>First Name</label>
-            <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="off">
-            </div>
+              <!-- ================= TITLE ================= -->
 
-            <label>Last Name</label>
-            <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40">
-            </div>
-
-            <label>Email Address</label>
-            <div class="form-group">
-              <input type="text" id="email" class="form-control" autocomplete="off">
-            </div>
-
-            <div class="custom-control custom-checkbox form-group">
-              <input type="checkbox" id="signup" class="custom-control-input">
-              <label class="custom-control-label signup" for="signup">Signup to our newsletter</label>
-            </div>
-
-            <p>Please indicate your shipping option preferences by selecting the relevant option</p>
-
-            <div class=" form-group">
-              <div class="custom-control custom-radio">
-                <input type="radio" id="customRadio1" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio1">Standard 10 to 14 days</label>
-              </div>
-              <div class="custom-control custom-radio">
-                <input type="radio" id="customRadio2" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio2">Priority 7 to 10 days</label>
+              <!-- БУЛО: <label> без for, поле не позначене як обовʼязкове -->
+              <!-- СТАЛО: label повʼязаний з select + required -->
+              <label for="title">Title <span class="required" aria-hidden="true">*</span></label>
+              <div class="form-group">
+                <select
+                  class="custom-select"
+                  id="title"
+                  name="title"
+                  required
+                  aria-required="true">
+                  <option value="">Please select</option>
+                  <option value="Mr">Mr</option>
+                  <option value="Mrs">Mrs</option>
+                  <option value="Miss">Miss</option>
+                  <option value="Ms">Ms</option>
+                  <option value="Mx">Mx</option>
+                  <option value="Dr">Dr</option>
+                </select>
               </div>
 
-              <div class="custom-control custom-radio">
-                <input type="radio" id="customRadio3" name="customRadio" class="custom-control-input">
-                <label class="custom-control-label" for="customRadio3">3 workings days</label>
+              <!-- ================= FIRST NAME ================= -->
+
+              <!-- БУЛО: label без for -->
+              <!-- СТАЛО: label for + required -->
+              <label for="first">First Name <span class="required" aria-hidden="true">*</span></label>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="first"
+                  name="first"
+                  class="form-control"
+                  autocomplete="off"
+                  required
+                  aria-required="true">
               </div>
+
+              <!-- ================= LAST NAME ================= -->
+
+              <label for="last">Last Name <span class="required" aria-hidden="true">*</span></label>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="last"
+                  name="last"
+                  class="form-control"
+                  autocomplete="off"
+                  maxlength="40"
+                  required
+                  aria-required="true">
+              </div>
+
+              <!-- ================= EMAIL ================= -->
+
+              <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  autocomplete="off"
+                  required
+                  aria-required="true">
+              </div>
+
+              <!-- ================= NEWSLETTER ================= -->
+              <div class="custom-control custom-checkbox form-group">
+                <input
+                  type="checkbox"
+                  id="signup"
+                  name="signup"
+                  class="custom-control-input">
+                <label class="custom-control-label" for="signup">
+                  Signup to our newsletter <span aria-hidden="true">(Optional)</span>
+                </label>
+              </div>
+
+              <!-- ================= SHIPPING OPTIONS ================= -->
+
+              <!-- БУЛО: radio без логічного групування -->
+              <!-- СТАЛО: згруповано за допомогою fieldset + legend -->
+              <fieldset class="form-group">
+                <legend>Shipping options <span aria-hidden="true">(Optional)</span></legend>
+                <div class="custom-control custom-radio">
+                  <input
+                    type="radio"
+                    id="shipping1"
+                    name="shipping"
+                    class="custom-control-input">
+                  <label class="custom-control-label" for="shipping1">
+                    Standard 10 to 14 days
+                  </label>
+                </div>
+
+                <div class="custom-control custom-radio">
+                  <input
+                    type="radio"
+                    id="shipping2"
+                    name="shipping"
+                    class="custom-control-input">
+                  <label class="custom-control-label" for="shipping2">
+                    Priority 7 to 10 days
+                  </label>
+                </div>
+
+                <div class="custom-control custom-radio">
+                  <input
+                    type="radio"
+                    id="shipping3"
+                    name="shipping"
+                    class="custom-control-input">
+                  <label class="custom-control-label" for="shipping3">
+                    3 working days
+                  </label>
+                </div>
+
+              </fieldset>
+
+              <!-- ================= SUBMIT ================= -->
+
+              <button type="submit" class="btn btn-primary">
+                Create Account
+              </button>
+
             </div>
+          </form>
 
-            <p>By creating an account, you acknowledge that you're aware that your personal data will be used in line with our <a href="#">Privacy Policy</a>. View our <a href="#">Customer Data Promise</a> for more information.</p>
-
-            <p>You are also agreeing to cookies being used in line with our <a href="#">Cookie Policy</a> Details on how to disable cookies are set out in the same policy.</p>
-
-            <button type="submit" class="btn btn-primary">Create Account</button>
-          </div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 </main>
+
 <!-- FOOTER -->
 <footer class="bg-dark bg-cover footer">
   <div class="py-12 border-bottom border-gray-700">
@@ -213,7 +279,7 @@
       <div class="row">
         <div class="col-12 col-md-3">
           <!-- Heading -->
-          <img src="./assets/img/site/logobw.png" width="205" height="81">
+          <img src="./assets/img/site/logobw.png" width="205" height="81" alt="ACME Fashion House logo (black and white)">
         </div>
         <div class="col-6 col-sm">
 
@@ -274,19 +340,22 @@
       <div class="container">
         <div class="row">
           <div class="col-auto">
-
             <!-- Payment methods -->
-            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" >
-            <img class="footer-payment" src="./assets/img/payment/visa.svg" >
-            <img class="footer-payment" src="./assets/img/payment/amex.svg" >
-            <img class="footer-payment" src="./assets/img/payment/paypal.svg" >
-            <img class="footer-payment" src="./assets/img/payment/maestro.svg" >
-            <img class="footer-payment" src="./assets/img/payment/klarna.svg" >
-
+            <!-- БУЛО: alt відсутні -->
+            <!-- СТАЛО: alt для платіжних іконок -->
+             <img class="footer-payment" src="./assets/img/payment/mastercard.svg" alt="Mastercard">
+             <img class="footer-payment" src="./assets/img/payment/visa.svg" alt="Visa">
+             <img class="footer-payment" src="./assets/img/payment/amex.svg" alt="American Express">
+             <img class="footer-payment" src="./assets/img/payment/paypal.svg" alt="PayPal">
+             <img class="footer-payment" src="./assets/img/payment/maestro.svg" alt="Maestro">
+             <img class="footer-payment" src="./assets/img/payment/klarna.svg" alt="Klarna">
           </div>
         </div>
       </div>
     </div>
 </footer>
+</body>
+</html>
+
 </body>
 </html>

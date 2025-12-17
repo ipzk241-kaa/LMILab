@@ -189,3 +189,6 @@ input:focus, select:focus
 { 
 	left: 1rem; top: 1rem; background:#fff; padding:.5rem 1rem; z-index:10000; 
 }
+.required{
+	color:#B30F00;
+}
